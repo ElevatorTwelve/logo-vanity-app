@@ -1,0 +1,21 @@
+node_modules/
+exports/
+tests/out/
+uploads/
+.DS_Store
+*.log
+.env*
+*.mov
+user-presets/
+.run/
+Artifacts/EPS-for Test/
+Artifacts/Screenshots/
+Artifacts/repo header image/
+.idea/
+.vscode/
+*.swp
+
+# Local handoff notes (kept in Artifacts/, never committed)
+HANDOFF.md
+Artifacts/HANDOFF.md
+dist/

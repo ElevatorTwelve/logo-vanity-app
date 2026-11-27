@@ -1,0 +1,33 @@
+{
+  "frames": 24,
+  "width": 320,
+  "height": 180,
+  "fps": 12,
+  "presets": [
+    "hero-gold",
+    "shatter-steel",
+    "midnight-reveal",
+    "saturday-morning",
+    "toy-box",
+    "crimson-epic",
+    "arcane-academy",
+    "night-terror",
+    "neon-noir",
+    "blockbuster-trailer",
+    "prestige-drama",
+    "deep-space",
+    "molten-forge",
+    "carved-monument",
+    "luxury-pearl",
+    "heavy-impact",
+    "retro-chrome",
+    "clean-documentary",
+    "kingdom-rising",
+    "glass-gallery",
+    "countdown-gold",
+    "spotlight-haze",
+    "venetian-noir",
+    "stadium-fly-through",
+    "soft-clay-pop"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "logo-vanity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local 3D logo title-sequence generator (code-rendered, no AI imagery)",
+  "scripts": {
+    "start": "node server.js",
+    "vendor": "node scripts/build-vendor.mjs",
+    "loops": "node scripts/render-preset-loops.mjs",
+    "verify:blender": "node scripts/verify-blender.mjs",
+    "app": "electron .",
+    "dist": "electron-builder --mac --dir"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "multer": "^2.5.0",
+    "opentype.js": "^2.0.0",
+    "potrace": "^2.1.8",
+    "sharp": "^0.35.5",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@countertype/clipper2-ts": "^1.5.4",
+    "@kninnug/constrainautor": "^4.1.0",
+    "delaunator": "^5.1.0",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "0.25.12",
+    "puppeteer-core": "^25.17.0"
+  },
+  "main": "electron/main.mjs",
+  "build": {
+    "appId": "com.elevatortwelve.vertice3d",
+    "productName": "Vertice-3D",
+    "files": [
+      "**/*",
+      "!tests/**",
+      "!fixtures/*.eps",
+      "!dist/**",
+      "!docs/**",
+      "!electron/after-pack.cjs"
+    ],
+    "asar": false,
+    "afterPack": "electron/after-pack.cjs"
+  },
+  "author": "ElevatorTwelve"
+}

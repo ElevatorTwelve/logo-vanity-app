@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 90">
+<path id="part-0" data-name="N" fill="#d4af37" fill-rule="evenodd" d="M0 90L0 0L18 0L58 58L58 0L76 0L76 90L58 90L18 32L18 90Z"/>
+<path id="part-1" data-name="O" fill="#d4af37" fill-rule="evenodd" d="M126 0C150.9 0 171 20.1 171 45C171 69.9 150.9 90 126 90C101.1 90 81 69.9 81 45C81 20.1 101.1 0 126 0ZM126 16C110 16 98 28.9 98 45C98 61.1 110 74 126 74C142 74 154 61.1 154 45C154 28.9 142 16 126 16Z"/>
+<path id="part-2" data-name="V" fill="#d4af37" fill-rule="evenodd" d="M176 0L195 0L215 62L235 0L254 0L224 90L206 90Z"/>
+<path id="part-3" data-name="A" fill="#d4af37" fill-rule="evenodd" d="M270 90L295 0L315 0L330 90L312 90L309 70L283 70L279 90ZM286 54L306 54L298 20Z"/>
+</svg>

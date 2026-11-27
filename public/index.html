@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vertice-3D</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/styles/app.css">
+<link rel="stylesheet" href="/styles/r2-scene.css">
+<script type="importmap">
+{ "imports": { "three": "/vendor/three/build/three.module.js", "three/addons/": "/vendor/three/addons/" } }
+</script>
+</head>
+<body>
+<div id="app">
+  <header id="topbar"></header>
+  <aside id="left" aria-label="Logo, parts and presets"><div id="left-body"></div></aside>
+  <main id="stage" data-bg="checker">
+    <canvas id="view" tabindex="0" aria-label="3D viewport"></canvas>
+    <div id="safe"></div>
+    <div id="hint">Drop a PNG, EPS or SVG logo here</div>
+  </main>
+  <aside id="right" aria-label="Inspector">
+    <nav id="tabs" role="tablist" aria-orientation="vertical" aria-label="Inspector sections"></nav>
+    <div id="inspector"></div>
+  </aside>
+  <section id="timeline" aria-label="Timeline"></section>
+  <div class="resizer v" id="rs-left" role="separator" aria-orientation="vertical" aria-label="Resize the left panel" tabindex="0" title="Drag to resize, double-click to reset"></div>
+  <div class="resizer v" id="rs-right" role="separator" aria-orientation="vertical" aria-label="Resize the details panel" tabindex="0" title="Drag to resize, double-click to reset"></div>
+  <div class="resizer h" id="rs-timeline" role="separator" aria-orientation="horizontal" aria-label="Resize the timeline" tabindex="0" title="Drag to resize, double-click to reset"></div>
+</div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+/* per-object geometry */
+.geo-target-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.geo-target-row .btn { flex: none; }
+.geo-target .hint { margin: 4px 0 0; }
+.ovr-dot { background: none; border: 0; padding: 0 2px; cursor: pointer; color: var(--accent); font-size: 10px; line-height: 1; }
+.ovr-dot[hidden] { display: none; }
+.row.ovr .lbl { color: var(--accent); }
+.ovr-head { display: flex; align-items: center; gap: 6px; margin: 2px 0 4px; }
+
+/* preset gallery: user presets, loop preview, save dialog */
+.card .thumb canvas.loop { position: absolute; inset: 0; opacity: 0; transition: none; }
+.card.looping .thumb canvas.loop { opacity: 1; }
+.card.user .meta b { display: flex; align-items: center; gap: 6px; }
+.card .card-tools { display: flex; gap: 4px; padding: 0 8px 8px; }
+.card .card-tools .btn { padding: 1px 6px; font-size: 11px; }
+.preset-actions { display: flex; gap: 6px; margin: 6px 0; flex-wrap: wrap; }
+.save-preset { border: 1px solid var(--line-2); border-radius: 3px; padding: 8px 10px; margin: 6px 0; background: var(--panel-2); }
+.save-preset .field { display: flex; flex-direction: column; gap: 2px; margin: 4px 0; }
+.save-preset input[type=text], .save-preset textarea { background: var(--field); border: 1px solid var(--line); border-radius: 3px; padding: 3px 6px; width: 100%; }
+.save-preset .thumbprev { width: 160px; aspect-ratio: 16 / 9; border: 1px solid var(--line); display: block; margin: 4px 0; }
+.card .card-main { display: flex; flex-direction: column; width: 100%; background: none; border: 0; padding: 0; margin: 0; text-align: left; color: inherit; cursor: pointer; }
+.card.user { cursor: default; }
+.card .meta .text { width: 100%; }
