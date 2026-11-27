@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#2bd4ff"/><stop offset="1" stop-color="#1446c8"/></radialGradient>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r="5" fill="#fff" opacity=".18"/></pattern>
+<linearGradient id="face" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff36b"/><stop offset="1" stop-color="#ffb800"/></linearGradient>
+</defs>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#bg)"/>
+<rect x="100" y="100" width="824" height="824" rx="185" fill="url(#dots)"/>
+<polygon points="512,170 570,330 740,250 660,410 860,440 680,540 790,700 600,640 560,850 470,660 290,780 360,590 170,560 340,450 220,300 410,350" fill="#ff2e63" stroke="#111" stroke-width="16" stroke-linejoin="round"/>
+<g font-family="Arial Black, Impact, Helvetica, sans-serif" font-weight="900" font-size="330" text-anchor="middle">
+<text x="512" y="640" fill="#111" transform="translate(26 26)">3D</text>
+<text x="512" y="640" fill="#111" transform="translate(18 18)">3D</text>
+<text x="512" y="640" fill="#111" transform="translate(9 9)">3D</text>
+<text x="512" y="640" fill="url(#face)" stroke="#111" stroke-width="14" paint-order="stroke">3D</text>
+</g>
+</svg>
